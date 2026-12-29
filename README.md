@@ -19,6 +19,10 @@
 | [save-practice](https://github.com/ainewseveryday123/save-practice) | 用 GitHub 存版本、回到上一版的練習 | 進階班 第 1 章 |
 | [ai-news-daily](https://github.com/ainewseveryday123/ai-news-daily) | 每日 AI 新聞信：每天自動抓 AI 新聞、請 AI 寫重點、寄到信箱，每天的結果公開在[這一頁](https://ainewseveryday123.github.io/ai-news-daily/) | 初階班 第 3–5 章 |
 
+## 持續在寫的
+- [PM 用 AI 筆記](https://ainewseveryday123.github.io/pm-ai-notes/)：怎麼交代 AI、怎麼檢查它、怎麼用 PM 的流程把工具做成產品，每週兩篇。
+- [每日 AI 新聞信](https://ainewseveryday123.github.io/ai-news-daily/)：每天自動整理的 AI 新聞重點。
+
 ## 我在教的課（Hahow）
 - **AI PM 的 AI 課｜快速上手的初階班**：不用先會寫程式，從交代 AI 開始，做出一封每天早上自己寄到信箱的 AI 新聞信。
 - **AI PM 的 AI 課｜業界實務的進階班**：用 PM 在公司真的會走的流程（問題卡 → PRD → MVP → 拆任務 → 測試 → 上線 → 監控），讓 AI 把工具做成給別人用的產品。
