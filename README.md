@@ -1,0 +1,34 @@
+# Andy｜AI 軟體 PM
+
+做 AI 軟體 PM 六年，待過兩家上市櫃科技公司，負責把 AI 產品從規格推到上市。做產品的過程，也一直在用 AI：整理使用者回饋、寫規格、做小工具、請 AI 互相檢查。
+
+## 經歷
+**專業**
+- 六年 AI 軟體 PM，負責多項 AI 軟體產品從規格到上市，累積 15 個以上 AI 功能（檢索增強生成、視覺語言模型、語意搜尋）。
+- 用 AI 寫程式工具做原型、測試工具和內部小工具，先驗證再交給工程團隊。
+
+**教學與分享**
+- 兩家公司內部的 AI 工具分享。
+- 台大 AI 應用社團：講過一次 AI 應用。
+
+## 作品（都是課程裡帶著做的，程式和版本紀錄都公開）
+| 專案 | 做什麼 | 對應課程 |
+|---|---|---|
+| [a-board-tracker](https://github.com/ainewseveryday123/a-board-tracker) | 自動抓 GitHub 和論壇的使用者回饋，合併去重、分類排優先、給建議做法，產生報告網頁（[看報告](https://ainewseveryday123.github.io/a-board-tracker/)，2026/12/02 錄課時的版本） | 進階班 第 4–7 章 |
+| [a-board-demo](https://github.com/ainewseveryday123/a-board-demo) | 進階班的示範資料（虛構的 A 任務板產品） | 進階班 |
+| [save-practice](https://github.com/ainewseveryday123/save-practice) | 用 GitHub 存版本、回到上一版的練習 | 進階班 第 1 章 |
+| [ai-news-daily](https://github.com/ainewseveryday123/ai-news-daily) | 每日 AI 新聞信：每天自動抓 AI 新聞、請 AI 寫重點、寄到信箱，每天的結果公開在[這一頁](https://ainewseveryday123.github.io/ai-news-daily/) | 初階班 第 3–5 章 |
+
+## 我在教的課（Hahow）
+- **AI PM 的 AI 課｜快速上手的初階班**：不用先會寫程式，從交代 AI 開始，做出一封每天早上自己寄到信箱的 AI 新聞信。
+- **AI PM 的 AI 課｜業界實務的進階班**：用 PM 在公司真的會走的流程（問題卡 → PRD → MVP → 拆任務 → 測試 → 上線 → 監控），讓 AI 把工具做成給別人用的產品。
+
+老師頁：[hahow.in/@andyaipm](https://hahow.in/@andyaipm?tr=andyaipm)
+
+## 我相信的幾件事
+- AI 工具幾個月就換一輪，方法不太變：交代清楚，然後檢查。
+- 先打通，再變好；一次只改一件事。
+- AI 給選項，決定的是人。
+
+---
+內容是個人經驗與意見，不代表任何公司。
